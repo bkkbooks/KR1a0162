@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1a0162/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書經部一
+  hash: sha256:5111095677a17a819f758c15b1f1277a321ca96156d9a58f561e94ee59984d92
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1a0162_WYG_000-1a, image: WYG0053/WYG0053-0671a.png}
+body:
+  text: 周易章句證異易類提要臣等謹案周易章句證異十二卷國朝翟均亷撰均亷字春沚仁和人官內閣中書是編取周易上下經古今本同異之處互相考證如李鼎祚卦辭前分冠序卦周燔卦辭前列大象卦辭復列彖𫝊趙汝梅卦辭前列大象卦辭後列彖傳次文言次爻辭李過方逢辰乾卦卦辭後列彖傳次文言釋彖處次大象次爻辭蔡淵卦辭後列大象次彖傳文言别為一傳傳低一字王洙于經中不載卦辭别為一篇之類此篇章之同異也如乾卦三爻孟喜作夕惕若夤句厲無咎句苟爽虞翻王弼作夕惕若厲句邵子朱震朱子作夕惕若句此句讀之同異也遂卦逐爻悉為臚列間或附以己意以亷案二字别之古今本異同之處校勘頗為精密雖近時之書而所言皆有依據轉勝郭京舉正以意刋改託言于王韓舊本者也乾隆四十五年十一月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:e050580b0d31c156c022b6caec8c9deb5681f3f1a2c54b1f45983bd454bbe136
+metadata:
+  title: 周易章句證異
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:01:05.978668'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR1a0162/KR1a0162_000.txt
+hash: sha256:fa97bfbed0dfd6cd353944fd37c23dd5a382cb647564dd5f94b16bc2129d5d5c
